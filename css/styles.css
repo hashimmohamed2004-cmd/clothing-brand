@@ -938,7 +938,14 @@ select {
 @media (max-width: 560px) {
   .product-grid,
   .product-grid.cols-4,
-  .category-grid { grid-template-columns: 1fr; }
+  .category-grid { grid-template-columns: repeat(2, 1fr); }
+
+  .product-grid { gap: 0.45rem; }
+
+  .card-copy { padding: 0.6rem 0.65rem 0.75rem; }
+
+  .card-copy h3,
+  .line-name { font-size: 0.98rem; }
 
   .cart-row {
     grid-template-columns: 72px minmax(0, 1fr);
@@ -1168,37 +1175,44 @@ body[data-page="home"] .site-header.is-solid {
   }
 
   .look-hero {
-    height: 100svh;
-    min-height: 32rem;
+    height: 62svh;
+    min-height: 18rem;
   }
 
-  .look-hero img { object-position: 42% center; }
+  .look-hero img { object-position: center 28%; }
 
   .look-hero-copy {
-    padding: calc(var(--header) + env(safe-area-inset-top) + 1.35rem) 1.15rem 2.25rem;
+    padding: calc(var(--header) + env(safe-area-inset-top) + 0.8rem) 1.15rem 1.4rem;
   }
 
   .look-mark {
-    font-size: clamp(3.15rem, 17vw, 4.6rem);
+    font-size: clamp(2.4rem, 12vw, 3.4rem);
     letter-spacing: 0.04em;
   }
 
   .look-tag {
-    letter-spacing: 0.18em;
-    font-size: 0.92rem;
+    letter-spacing: 0.16em;
+    font-size: 0.82rem;
   }
 
+  .look-tile img { aspect-ratio: 1 / 1; }
   .look-row-5 .look-tile:last-child { grid-column: 1 / -1; }
-  .look-row-5 .look-tile:last-child img { aspect-ratio: 3 / 2; }
-  .look-quote { min-height: 14rem; padding: 1.6rem 1rem; }
+  .look-row-5 .look-tile:last-child img,
+  .look-row-3 .look-tile img { aspect-ratio: 16 / 10; }
+  .look-quote { min-height: 9rem; padding: 1.2rem 1rem; }
+
+  .card-visual img,
+  .product-visual img,
+  .line-media img { aspect-ratio: 1 / 1; }
 
   .shop-toolbar { align-items: center; }
 
   .page { padding: 1.5rem 0 3rem; }
   .wrap { width: min(1180px, calc(100% - 1.4rem)); }
 
-  .page-title { font-size: clamp(2.15rem, 11vw, 3.2rem); }
-  .product-price { font-size: 1.7rem; }
+  .page-title { font-size: clamp(1.85rem, 8vw, 2.5rem); }
+  .product-price { font-size: 1.45rem; }
+  .summary-total { font-size: 2rem; }
   .product-info .btn { width: 100%; min-width: 0; }
   #checkout-form > .btn,
   .empty-state .btn,
