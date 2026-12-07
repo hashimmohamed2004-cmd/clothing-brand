@@ -133,7 +133,7 @@ a { color: inherit; }
 
 .site-header .logo img {
   display: block;
-  height: 5.6rem;
+  height: 4.4rem;
   width: auto;
 }
 
@@ -896,6 +896,12 @@ select {
   margin-bottom: 0.45rem;
 }
 
+@media (min-width: 1100px) {
+  .product-grid { grid-template-columns: repeat(4, 1fr); }
+  .card-copy h3,
+  .line-name { font-size: 1.05rem; }
+}
+
 @media (max-width: 1100px) {
   .product-grid.cols-4 { grid-template-columns: repeat(2, 1fr); }
 }
@@ -974,8 +980,9 @@ body[data-page="home"] .site-header.is-solid {
 
 .look-hero {
   position: relative;
-  height: 78vh;
-  min-height: 560px;
+  height: 54vh;
+  min-height: 420px;
+  max-height: 620px;
   background: #07080a;
   display: flex;
   align-items: center;
@@ -1008,7 +1015,7 @@ body[data-page="home"] .site-header.is-solid {
   margin: 0;
   font-family: var(--display);
   font-weight: 500;
-  font-size: clamp(4.6rem, 9vw, 8rem);
+  font-size: clamp(3.2rem, 6vw, 5.2rem);
   line-height: 0.82;
   letter-spacing: 0.08em;
 }
@@ -1069,7 +1076,7 @@ body[data-page="home"] .site-header.is-solid {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 5 / 4;
   display: block;
 }
 
@@ -1103,7 +1110,7 @@ body[data-page="home"] .site-header.is-solid {
 }
 
 @media (max-width: 980px) {
-  .look-hero { height: 86vh; }
+  .look-hero { height: 62vh; max-height: none; }
   .look-hero-copy { padding: 5.5rem 1.25rem 2.5rem; }
   .look-row-5 { grid-template-columns: repeat(2, 1fr); }
   .look-row-5 .look-tile:last-child { grid-column: 1 / -1; }
