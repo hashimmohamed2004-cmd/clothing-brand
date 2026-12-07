@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>All · Halyard</title>
+  <meta name="description" content="Shop Halyard hoodies, jackets, hats, and pants.">
+  <meta name="theme-color" content="#0b0c0e">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b0c0e'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Arial' font-size='11' fill='%23eceae6'%3EHY%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="shop">
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="header-brand">
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open categories">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6">
+          <path d="M4 7h16M4 12h16M4 17h16"></path>
+        </svg>
+      </button>
+    </div>
+    <a class="logo" href="index.html"><img src="images/logo.png" alt="Halyard"></a>
+    <form class="search-form" action="shop.html" method="get" role="search">
+      <label class="sr-only" for="site-search">Search</label>
+      <input id="site-search" name="q" type="search" placeholder="Search" autocomplete="off" enterkeyhint="search">
+    </form>
+    <div class="header-tools">
+      <a class="cart-link" href="cart.html">
+        <span class="sr-only">Cart</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6">
+          <path d="M6 7h12l-1 13H7L6 7z"></path>
+          <path d="M9 7V6a3 3 0 0 1 6 0v1"></path>
+        </svg>
+        <span class="cart-count" data-cart-count>0</span>
+      </a>
+    </div>
+  </header>
+  <div id="nav-backdrop" class="cat-backdrop" hidden></div>
+  <nav id="mobile-nav" class="cat-menu side-nav" aria-hidden="true" aria-label="Categories">
+    <div class="cat-menu-head">
+      <p class="eyebrow">Categories</p>
+    </div>
+    <a href="shop.html?category=hoodies" data-nav="hoodies">Hoodies</a>
+    <a href="shop.html?category=jackets" data-nav="jackets">Jackets</a>
+    <a href="shop.html?category=hats" data-nav="hats">Hats</a>
+    <a href="shop.html?category=sweatpants" data-nav="sweatpants">Pants</a>
+  </nav>
+  <span class="sr-only" data-cart-live aria-live="polite"></span>
+
+  <main id="content" class="wrap page" tabindex="-1">
+    <noscript><p>Turn on JavaScript to filter the shop and use the cart.</p></noscript>
+    <div class="shop-toolbar">
+      <p id="result-count" aria-live="polite"></p>
+      <div class="shop-actions">
+        <label class="sort-label">Sort
+          <select id="sort">
+            <option value="newest">Newest</option>
+            <option value="price-asc">Price, low to high</option>
+            <option value="price-desc">Price, high to low</option>
+          </select>
+        </label>
+      </div>
+    </div>
+    <div id="product-grid" class="product-grid"></div>
+    <form id="filters" hidden>
+      <fieldset>
+        <legend class="sr-only">Category</legend>
+        <label class="choice"><input type="radio" name="category" value="" checked> All</label>
+        <label class="choice"><input type="radio" name="category" value="hoodies"> Hoodies</label>
+        <label class="choice"><input type="radio" name="category" value="jackets"> Jackets</label>
+        <label class="choice"><input type="radio" name="category" value="hats"> Hats</label>
+        <label class="choice"><input type="radio" name="category" value="sweatpants"> Pants</label>
+      </fieldset>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <a class="logo" href="index.html">HALYARD</a>
+        <p>Streetwear cut in black, charcoal, and steel.</p>
+      </div>
+      <p class="fine">© 2026 Halyard. Preview store. Checkout does not take payment.</p>
+    </div>
+  </footer>
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
